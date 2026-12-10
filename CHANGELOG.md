@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.10.1](https://github.com/bmf-san/gohan/compare/v1.10.0...v1.10.1) (2026-12-07)
+
+
+### Continuous Integration
+
+* run PR automation on pull_request instead of pull_request_target ([#215](https://github.com/bmf-san/gohan/issues/215)) ([4899567](https://github.com/bmf-san/gohan/commit/48995675fcd7b9146c0088878f71a8b8c85aa643))
+
 ## [1.10.0](https://github.com/bmf-san/gohan/compare/v1.9.0...v1.10.0) (2026-11-25)
 
 
