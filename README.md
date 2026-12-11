@@ -98,7 +98,7 @@ Full documentation site: **https://bmf-san.github.io/gohan/**
 
 | Site | Description |
 |---|---|
-| [bmf-tech.com](https://bmf-tech.com) ([source](https://github.com/bmf-san/bmf-tech)) | Personal tech blog — i18n (EN/JA), 700+ articles, Cloudflare Pages |
+| [bmf-tech.com](https://bmf-tech.com) | Personal tech blog — i18n (EN/JA), 700+ articles, Cloudflare Pages |
 
 ---
 
