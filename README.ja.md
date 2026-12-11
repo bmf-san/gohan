@@ -140,7 +140,7 @@ books:
 
 | サイト | 説明 |
 |---|---|
-| [bmf-tech.com](https://bmf-tech.com) ([ソース](https://github.com/bmf-san/bmf-tech)) | 個人テックブログ — i18n (EN/JA)・700+ 記事・Cloudflare Pages 配信 |
+| [bmf-tech.com](https://bmf-tech.com) | 個人テックブログ — i18n (EN/JA)・700+ 記事・Cloudflare Pages 配信 |
 
 ---
 
