@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.10.2](https://github.com/bmf-san/gohan/compare/v1.10.1...v1.10.2) (2026-12-11)
+
+
+### Bug Fixes
+
+* **deps:** bump Go toolchain to 1.26.12 to patch stdlib vulnerabilities ([#219](https://github.com/bmf-san/gohan/issues/219)) ([dc6b62c](https://github.com/bmf-san/gohan/commit/dc6b62c02e9be8962221ec0c63d94a8e1c6b9f95))
+
+
+### Documentation
+
+* drop the source link from the bmf-tech.com row in the README ([#217](https://github.com/bmf-san/gohan/issues/217)) ([aa01139](https://github.com/bmf-san/gohan/commit/aa011395ee5d5f9a095446aba7d093896d4a447e))
+
 ## [1.10.1](https://github.com/bmf-san/gohan/compare/v1.10.0...v1.10.1) (2026-12-07)
 
 
